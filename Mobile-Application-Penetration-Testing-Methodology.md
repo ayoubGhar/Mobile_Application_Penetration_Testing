@@ -48,4 +48,19 @@ During threat modeling, consider the following security questions:
 - Evaluate the associated risk levels.
 - Prioritize security weaknesses based on their impact.
 
+# Static vs Dynamic Analysis
+
+| Criteria | Static Analysis (SAST) | Dynamic Analysis (DAST) |
+|---|---|---|
+| **Definition** | Analyzes the application without running it. | Analyzes the application while running it. |
+| **Execution Required?** | No | Yes |
+| **Analysis Target** | Source code / Application files | Running application |
+| **General Understanding** | Provides a general idea about the application. | Observes application behavior during execution. |
+| **Finds Hardcoded Secrets?** | Yes | No |
+| **Finds Runtime Issues?** | No | Yes |
+| **Finds API Weaknesses?** | Limited | Yes |
+| **Identifies Insecure Code Patterns?** | Yes | Limited |
+| **Example Vulnerabilities** | Hardcoded credentials, insecure code patterns. | Unencrypted credentials, insecure data storage, runtime issues. |
+| **Main Advantage** | Identifies issues without executing the application. | Identifies vulnerabilities during execution. |
+| **Main Limitation** | Cannot directly identify runtime vulnerabilities. | Requires a running application and testing environment. |
 ---
